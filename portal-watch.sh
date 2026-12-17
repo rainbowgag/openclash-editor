@@ -174,11 +174,9 @@ location = /hotspot-detect.html { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /library/test/success.html { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /generate_204 { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /gen_204 { return 302 http://$lan_ip/cgi-bin/luci/oec; }
-location = /connecttest.txt { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /redirect { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /canonical.html { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 location = /success.txt { return 302 http://$lan_ip/cgi-bin/luci/oec; }
-location = /ncsi.txt { return 302 http://$lan_ip/cgi-bin/luci/oec; }
 EOF
     if nginx -t -c /etc/nginx/uci.conf >/dev/null 2>&1; then
       /etc/init.d/nginx reload >/dev/null 2>&1 || true
